@@ -1,18 +1,7 @@
-# React + Vite
+<img width="1912" height="885" alt="image" src="https://github.com/user-attachments/assets/cadf9dca-3ef8-409e-ac24-20d31311ac26" />
+<img width="1482" height="822" alt="image" src="https://github.com/user-attachments/assets/e6edc53d-bfbf-4406-9047-3aa8dadb73f3" />
+<img width="850" height="748" alt="image" src="https://github.com/user-attachments/assets/539e2d85-ef88-4164-aad2-048ef65f5c3e" />
+<img width="865" height="802" alt="image" src="https://github.com/user-attachments/assets/79660a1a-5b71-46d0-bede-ca5a1d3172b3" />
+<img width="1576" height="360" alt="image" src="https://github.com/user-attachments/assets/c883533b-6787-4611-90f9-b1034c9e3558" />
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
-Currently, two official plugins are available:
-
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
-
-## React Compiler
-
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
-
-Note: This will impact Vite dev & build performances.
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
