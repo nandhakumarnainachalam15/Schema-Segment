@@ -1,0 +1,65 @@
+.main-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.open-modal-btn {
+  background-color: #007bff;
+  color: white;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
+.app-background {
+  height: 100vh;
+  background-color: #f4f4f4;
+  display: flex;
+  flex-direction: column;
+  transition: filter 0.3s ease;
+} 
+.header-bar {
+  background-color: #009688;
+  color: white;
+  padding: 14px 25px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 16px;
+  font-weight: 500;
+}
+.back-arrow {
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.header-title {
+  font-size: 16px;
+}
+
+
+.content-section {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+.outline-btn {
+  background: transparent;
+  color: black;
+  border: 2px solid blueviolet;
+  padding: 10px 24px;
+  font-size: 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.outline-btn:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
